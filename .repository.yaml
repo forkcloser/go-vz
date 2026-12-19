@@ -1,0 +1,12 @@
+description: "Go binding for Apple's Virtualization.framework on Apple silicon. Fork of Code-Hex/vz with one vmnet network per virtual machine and a virtio socket that closes and half-closes cleanly."
+topics:
+  - apple-silicon
+  - fork
+  - go
+  - golang
+  - macos
+  - virtio
+  - virtual-machine
+  - virtualization
+  - virtualization-framework
+  - vmnet
