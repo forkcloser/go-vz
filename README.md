@@ -47,7 +47,7 @@ attachment needs the macOS 26 SDK to compile.
 ## Developing
 
 Every workflow runs through `just`: `just lint`, `just test`, `just fix`;
-`just --list` shows the rest. The contributor rules are in `AGENTS.md`.
+`just --list` shows the rest.
 
 [Virtualization.framework]: https://developer.apple.com/documentation/virtualization
 [Code-Hex/vz]: https://github.com/Code-Hex/vz
